@@ -1,0 +1,7 @@
+{
+  "name": "it35-removal",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
